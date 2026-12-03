@@ -51,14 +51,9 @@ Experience the application:
 
 ## 🚀 Getting Started
 
-### 1. Clone the Repository
 
-```bash
-git clone https://github.com/indreshps/expense-tracker.git
-cd expense-tracker
-```
 
-### 2. Create MySQL Database
+### 1. Create MySQL Database
 
 ```sql
 CREATE DATABASE expense_tracker;
