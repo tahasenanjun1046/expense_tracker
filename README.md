@@ -49,48 +49,6 @@ Experience the application:
 
 [**Expense Tracker V3 – Live Application**](https://expense-tracker-production-5356.up.railway.app/)
 
-## 🚀 Getting Started
-
-
-
-### 1. Create MySQL Database
-
-```sql
-CREATE DATABASE expense_tracker;
-```
-
-### 3. Configure Database
-
-Set your MySQL password using the environment variable:
-
-```bash
-DB_PASSWORD=your_mysql_password
-```
-
-Configure other database environment variables if required.
-
-### 4. Run the Application
-
-```bash
-mvnw spring-boot:run
-```
-
-### 5. Open in Browser
-
-```text
-http://localhost:8080/
-```
-
-## 🔌 REST API
-
-| HTTP Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/expenses` | Get all expenses |
-| POST | `/api/expenses` | Create an expense |
-| PUT | `/api/expenses/{id}` | Update an expense |
-| DELETE | `/api/expenses/{id}` | Delete an expense |
-
-*Additional endpoints support expense searching and summaries.*
 
 ## 🎯 Project Goal
 
